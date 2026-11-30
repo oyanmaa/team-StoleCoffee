@@ -1,6 +1,39 @@
 .flex{
-    width: 100%;
+    
+    width:90%;
     height:auto;
     display:flex;
+   justify-content:space-between;
+    align-items:center;
+    margin:0 auto;
+    padding:20px 0;
 
+}
+
+.menu-main{
+    width:100%;
+    height:auto;
+
+}
+
+.menu-category{
+     width:90%;
+     height:auto;
+    margin:0 auto;
+    background-color:#fffbe2;
+}
+
+.menu-title{
+    width:90%;
+    height:auto;
+    margin:0 auto;
+    text-align:center;
+}
+
+.menu-price{
+    width:90%;
+    height:auto;
+    margin:0 auto;
+    text-align:center;
+    color:#b7a256;
 }
