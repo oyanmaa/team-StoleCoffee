@@ -1,0 +1,47 @@
+body{
+    background-color: #fff7ef;
+}
+
+h1 {
+    text-align: center;
+}
+
+.bbh-bogle-regular {
+  font-family: "BBH Bogle", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+.spring-h2 {
+    text-align: right;
+    font-family: "BBH Bogle", sans-serif;
+    color: #ea5550;
+    font-size: 40px;
+}
+
+.summer-h2{
+    text-align: right;
+    font-family: "BBH Bogle", sans-serif;
+    color: #2cb4ad;
+    font-size: 40px;
+}
+
+.autumn-h2{
+    text-align: right;
+    font-family: "BBH Bogle", sans-serif;
+    color: #946c45;
+    font-size: 40px;
+}
+
+.winter-h2{
+    text-align: right;
+    font-family: "BBH Bogle", sans-serif;
+    color: #5a4498;
+    font-size: 40px;
+}
+
+footer {
+    color: #ba8b40;
+    text-align: center;
+}
