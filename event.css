@@ -1,9 +1,7 @@
-body{
-    background-color: #fff7ef;
-}
-
-h1 {
-    text-align: center;
+.mochiy-pop-one-regular {
+  font-family: "Mochiy Pop One", sans-serif;
+  font-weight: 400;
+  font-style: normal;
 }
 
 .bbh-bogle-regular {
@@ -12,12 +10,30 @@ h1 {
   font-style: normal;
 }
 
+body{
+    background-color: #fff7ef;
+}
+
+.title {
+    text-align: center;
+    margin: 100px;
+    font-family: "BMochiy Pop One", sans-serif;
+    color: #3f312b;
+}
+
+.main-image {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+    margin-bottom: 80px;
+}
 
 .spring-h2 {
     text-align: right;
     font-family: "BBH Bogle", sans-serif;
     color: #ea5550;
     font-size: 40px;
+    margin: 40px;
 }
 
 .summer-h2{
@@ -25,6 +41,7 @@ h1 {
     font-family: "BBH Bogle", sans-serif;
     color: #2cb4ad;
     font-size: 40px;
+    margin: 40px;
 }
 
 .autumn-h2{
@@ -32,6 +49,7 @@ h1 {
     font-family: "BBH Bogle", sans-serif;
     color: #946c45;
     font-size: 40px;
+    margin: 40px;
 }
 
 .winter-h2{
@@ -39,6 +57,15 @@ h1 {
     font-family: "BBH Bogle", sans-serif;
     color: #5a4498;
     font-size: 40px;
+    margin: 40px;
+}
+
+.event-menu{
+    margin: 40px;
+}
+
+.month {
+    font-size: 20px;
 }
 
 footer {
