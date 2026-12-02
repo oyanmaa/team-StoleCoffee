@@ -1,0 +1,192 @@
+
+@charset "UTF-8";
+
+/* ==========================
+   基本カラー
+========================== */
+:root {
+    --brown: #795B42;
+    --brown-dark: #49392B;
+    --beige: #E9D9C5;
+    --beige-light: #F7F2EB;
+    --white: #FFFFFF;
+    --text: #403A34;
+}
+
+
+/* ==========================
+   ページ全体
+========================== */
+* {
+    box-sizing: border-box;
+    font-family: "Noto Serif JP", serif;
+}
+
+header {
+    font-family: "Noto Serif JP", serif;
+}
+
+.header-logo {
+    font-weight: 500;
+}
+
+
+body {
+    margin: 0;
+    background-color: var(--white);
+    color: var(--text);
+    font-family: "Noto Sans JP", sans-serif;
+    line-height: 1.8;
+}
+
+h1, h2, h3 {
+    font-family: "Noto Serif JP", serif;
+    font-weight: 500;
+}
+
+
+/* ==========================
+   メインコンテンツ
+========================== */
+main {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+main section {
+    margin-bottom: 60px;
+}
+
+
+/* ==========================
+   採用メッセージ
+========================== */
+.recruit-message {
+    text-align: center;
+    padding: 35px 20px;
+    margin-bottom: 40px;
+    color: var(--brown-dark);
+}
+
+.recruit-message h1 {
+    color: var(--brown);
+    font-size: 38px;
+    font-weight: 600;
+}
+
+.recruit-message h2 {
+    font-size: 22px;
+    font-weight: 500;
+    line-height: 2;
+}
+
+
+/* ==========================
+   背景画像
+========================== */
+.recruit-hero {
+    background-image:
+        url("image/baisen2.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    height: 330px;
+    margin-bottom: 50px;
+}
+
+
+/* ==========================
+   募集職種・募集カード
+========================== */
+#job > h2 {
+    color: var(--brown-dark);
+    border-bottom: 2px solid var(--beige);
+    padding-bottom: 10px;
+}
+
+.job-list {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+    margin-top: 30px;
+}
+
+.job-card {
+    background-color: var(--beige-light);
+    border: 1px solid var(--beige);
+    border-radius: 12px;
+    padding: 24px;
+}
+
+.job-card h3 {
+    color: var(--brown);
+    text-align: center;
+    background-color: var(--beige);
+    padding: 12px;
+    border-radius: 8px;
+}
+
+
+/* ==========================
+   募集要項
+========================== */
+.job-card dt {
+    color: var(--brown-dark);
+    font-weight: bold;
+    border-bottom: 1px solid var(--beige);
+    margin-top: 18px;
+}
+
+.job-card dd {
+    margin: 8px 0 0;
+}
+
+
+/* ==========================
+   応募案内
+========================== */
+#entry {
+    border-radius: 12px;
+    padding: 30px;
+    text-align: center;
+}
+
+#entry h2 {
+    color: var(--brown);
+}
+
+
+footer{
+    background-color: #fff;
+    color: #333;
+    text-align: center;
+    padding: 16px 24px;
+    margin-top: auto;
+}
+
+
+/* ==========================
+   スマートフォン対応
+========================== */
+@media screen and (max-width: 760px) {
+
+    .job-list {
+        grid-template-columns: 1fr;
+    }
+
+    .recruit-message h1 {
+        font-size: 28px;
+    }
+
+    .recruit-message h2 {
+        font-size: 17px;
+    }
+
+    .recruit-hero {
+        height: 220px;
+    }
+
+}
