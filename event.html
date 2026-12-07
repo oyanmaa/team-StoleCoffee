@@ -3,104 +3,171 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=BBH+Bogle&family=Mochiy+Pop+One&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=BBH+Bogle&family=Mochiy+Pop+One&display=swap"
+        rel="stylesheet"
+    >
+
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="event.css">
-    <title>イベント詳細</title>
+
+    <title>イベント詳細 | StoleCoffee</title>
 </head>
+
 <body>
     <header>
         <a class="header-logo" href="index.html">StoleCoffee</a>
-        <nav class="header-nav">
+
+        <nav class="header-nav" aria-label="メインナビゲーション">
             <ul class="header-list">
-                <li class="header-item"><a href="about.html">About</a></li>
-                <li class="header-item"><a href="services.html">Services</a></li>
-                <li class="header-item"><a href="contact.html">Contact</a></li>
+                <li class="header-item">
+                    <a href="about.html">About</a>
+                </li>
+                <li class="header-item">
+                    <a href="services.html">Services</a>
+                </li>
+                <li class="header-item">
+                    <a href="contact.html">Contact</a>
+                </li>
             </ul>
         </nav>
     </header>
+
     <main>
-        <img src="image/coffee.png" alt="Coffee" class="main-image">
+        <img
+            src="image/coffee.png"
+            alt="StoleCoffeeのコーヒー"
+            class="main-image"
+        >
+
         <hr>
 
         <h1 class="title">年間の期間限定フード＆ドリンク情報</h1>
+
         <hr>
-        <section>
-            <div>
-                <h2 class="spring-h2">Spring Event</h2>
-                <div class="event-menu">
+
+        <section aria-labelledby="spring-title">
+            <h2 id="spring-title" class="spring-h2">Spring Event</h2>
+
+            <div class="event-menu">
+                <div class="monthly-menu">
+                    <h3 class="month">3月</h3>
                     <ul>
-                        <p class="month">3月</p>
                         <li>旬の野菜たっぷり！サンドイッチ</li>
                         <li>魚介たっぷり！シーフードピザ</li>
                     </ul>
+                </div>
+
+                <div class="monthly-menu">
+                    <h3 class="month">4月</h3>
                     <ul>
-                        <p class="month">4月</p>
                         <li>春が香るさくらラテ</li>
                         <li>桜エビを使ったハムアボカドサンド</li>
                     </ul>
+                </div>
+
+                <div class="monthly-menu">
+                    <h3 class="month">5月</h3>
                     <ul>
-                        <p class="month">5月</p>
-                        <li>始まる！夏みかんジュース(炭酸無・炭酸有お選びいただけます)</li>
+                        <li>始まる！夏みかんジュース（炭酸無・炭酸有をお選びいただけます）</li>
                         <li>みかんピールのチーズタルト</li>
                     </ul>
                 </div>
-                <hr>
-                <h2 class="summer-h2">Summer Event</h2>
-                <div class="event-menu">
+            </div>
+        </section>
+
+        <hr>
+
+        <section aria-labelledby="summer-title">
+            <h2 id="summer-title" class="summer-h2">Summer Event</h2>
+
+            <div class="event-menu">
+                <div class="monthly-menu">
+                    <h3 class="month">6月</h3>
                     <ul>
-                        <p class="month">6月</p>
                         <li>～完熟～黄桃シェイク</li>
-                        <li>ギルティなさくらんぼパフェ(S/M/Lからお選びいただけます)</li>
+                        <li>ギルティなさくらんぼパフェ（S・M・Lからお選びいただけます）</li>
                     </ul>
+                </div>
+
+                <div class="monthly-menu">
+                    <h3 class="month">7月</h3>
                     <ul>
-                        <p class="month">7月</p>
                         <li>食感💮メロン果肉フラッペ</li>
-                        <li>旬の野菜を使った彩のサンド</li>
+                        <li>旬の野菜を使った彩りサンド</li>
                     </ul>
+                </div>
+
+                <div class="monthly-menu">
+                    <h3 class="month">8月</h3>
                     <ul>
-                        <p class="month">8月</p>
                         <li>シャインマスカットのchillソーダ</li>
                         <li>紫蘇とガーリックのチーズトースト</li>
                     </ul>
                 </div>
-                <hr>
-                <h2 class="autumn-h2">Autumn Event</h2>
-                <div class="event-menu">    
+            </div>
+        </section>
+
+        <hr>
+
+        <section aria-labelledby="autumn-title">
+            <h2 id="autumn-title" class="autumn-h2">Autumn Event</h2>
+
+            <div class="event-menu">
+                <div class="monthly-menu">
+                    <h3 class="month">9月</h3>
                     <ul>
-                        <p class="month">9月</p>
-                       <li>さつまいもピュレシェイク</li>
+                        <li>さつまいもピュレシェイク</li>
                         <li>かぼちゃケーキ</li>
                     </ul>
+                </div>
+
+                <div class="monthly-menu">
+                    <h3 class="month">10月</h3>
                     <ul>
-                        <p class="month">10月</p>
                         <li>魅惑のアップルフラッペ</li>
                         <li>梨の黄金しずくゼリー</li>
                     </ul>
+                </div>
+
+                <div class="monthly-menu">
+                    <h3 class="month">11月</h3>
                     <ul>
-                        <p class="month">11月</p>
                         <li>ゆず香るジンジャーティー</li>
                         <li>しいたけとツナを使った山のサンド</li>
                     </ul>
-                    <hr>
                 </div>
-                <h2 class="winter-h2">winter Event</h2>
-                <div class="event-menu">   
+            </div>
+        </section>
+
+        <hr>
+
+        <section aria-labelledby="winter-title">
+            <h2 id="winter-title" class="winter-h2">Winter Event</h2>
+
+            <div class="event-menu">
+                <div class="monthly-menu">
+                    <h3 class="month">12月</h3>
                     <ul>
-                        <p class="month">12月</p>
                         <li>キウイのフルーツティー</li>
                         <li>里芋を使ったほっとパスタ</li>
                     </ul>
+                </div>
+
+                <div class="monthly-menu">
+                    <h3 class="month">1月</h3>
                     <ul>
-                        <p class="month">1月</p>
                         <li>シャインマスカットのchillソーダ</li>
                         <li>紫蘇とガーリックのチーズトースト</li>
                     </ul>
+                </div>
+
+                <div class="monthly-menu">
+                    <h3 class="month">2月</h3>
                     <ul>
-                        <p class="month">2月</p>
                         <li>シャインマスカットのchillソーダ</li>
                         <li>紫蘇とガーリックのチーズトースト</li>
                     </ul>
@@ -108,6 +175,7 @@
             </div>
         </section>
     </main>
+
     <footer>
         <p>&copy; 2024 StoleCoffee. All rights reserved.</p>
     </footer>
