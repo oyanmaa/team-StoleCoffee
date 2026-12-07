@@ -152,7 +152,36 @@
         </div>
         <p class="copyright">&copy; 2027 StoleCoffee. All rights reserved.</p>
     </footer>
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
 
+            const targets = document.querySelectorAll(
+                ".box, .box2, .top-menu-title, .menu-table, " +
+                ".top-news, .newsbox-container, .box3, " +
+                ".fllow-title, .fllow-box"
+            );
+
+            targets.forEach(target => {
+                target.classList.add("scroll-reveal");
+            });
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add("show");
+
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, {
+                threshold: 0.15
+            });
+
+            targets.forEach(target => {
+                observer.observe(target);
+            });
+
+        });
+    </script>
 </body>
 
 </html>
