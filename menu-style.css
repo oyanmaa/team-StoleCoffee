@@ -9,6 +9,15 @@
 
 }
 
+.menu-h1{
+    font-size:150%;
+    width:100%;
+    height:auto;
+    margin:0 auto;
+    padding:20px 0;
+    color:#41250c;
+}
+
 .menu-main{
     width:80%;
     height:auto;
@@ -17,29 +26,43 @@
 }
 
 .menu-category{
-     width:90%;
+     width:100%;
      height:auto;
     margin:0 auto;
     padding:20px 0;
     background-color:rgb(248, 246, 241);
+    color:#41250c;
 }
 
 .menu-title{
-    width:90%;
+    width:100%;
     height:auto;
     margin:2% auto;
     text-align:center;
+    color:#41250c;
+}
+
+.menu-title-English{
+    width:100%;
+    height:auto;
+    font-size:70%;
+    margin:0 auto;
+    text-align:center;
+    color:#b7a256;
+    margin-bottom:2%;
 }
 
 .menu-price{
-    width:90%;
+    width:100%;
     height:auto;
     margin:0 auto;
     text-align:center;
+    color:#41250c;
 }
 
 .menu-size{
-    width:90%;
+    font-size:110%;
+    width:100%;
     height:auto;
     margin:0 auto;
     text-align:center;
