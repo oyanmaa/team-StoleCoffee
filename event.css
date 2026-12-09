@@ -1,6 +1,7 @@
 @charset "UTF-8";
 
 body {
+    margin: 0;
     background-color: #fff7ef;
 }
 
@@ -154,8 +155,4 @@ main > hr {
     margin: 0 clamp(1rem, 4vw, 2.5rem);
     border: 0;
     border-top: 1px solid #ead9cb;
-}
-
-footer {
-    color: #8a5d28;
 }
