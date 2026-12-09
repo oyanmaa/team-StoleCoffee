@@ -1,0 +1,203 @@
+@charset "UTF-8";
+
+/* ==========================
+   基本カラー
+========================== */
+
+:root {
+    --brown: #795B42;
+    --brown-dark: #49392B;
+    --beige: #E9D9C5;
+    --beige-light: #F7F2EB;
+    --white: #FFFFFF;
+    --text: #403A34;
+}
+
+
+/* ==========================
+   ページ全体
+========================== */
+
+* {
+    box-sizing: border-box;
+    font-family: "Noto Serif JP", serif;
+}
+
+header {
+    font-family: "Noto Serif JP", serif;
+}
+
+.header-logo {
+    font-weight: 500;
+}
+
+body {
+    margin: 0;
+    background-color: var(--white);
+    color: var(--text);
+    font-family: "Noto Sans JP", sans-serif;
+    line-height: 1.8;
+}
+
+h1, h2, h3 {
+    font-family: "Noto Serif JP", serif;
+    font-weight: 500;
+}
+
+
+/* ==========================
+   メインコンテンツ
+========================== */
+
+.page-title {
+    text-align: center;
+    color: var(--brown-dark);
+    font-size: 38px;
+    font-weight: 500;
+    margin-bottom: 25px;
+}
+
+main {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 10px 20px 40px;
+}
+
+main section {
+    margin-bottom: 25px;
+}
+
+
+/* メイン画像 */
+
+.main-image {
+    width: 100vw;
+    max-width: none;
+    height: 400px;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+    margin-left: calc(50% - 50vw);
+}
+
+
+/* ==========================
+   カフェコンセプト
+========================== */
+
+.concept {
+    max-width: 900px;
+    margin: 20px auto;
+    padding: 20px 30px;
+    text-align: center;
+    color: var(--text);
+}
+
+/* コンセプトの見出し */
+
+.concept h2 {
+    margin: 0 0 15px;
+}
+
+.concept h3 {
+    margin: 12px 0;
+    line-height: 1.8;
+}
+
+.concept p {
+    font-size: 18px;
+    line-height: 2.2;
+    margin-bottom: 20px;
+}
+
+
+/* ==========================
+   背景画像
+========================== */
+
+.recruit-hero {
+    width: 90%;
+    height: 280px;
+    margin: 0 auto 25px;
+
+    background-image:
+        linear-gradient(
+            rgba(255, 255, 255, 0.2),
+            rgba(255, 255, 255, 0.2)
+        ),
+        url("image/baisen2.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+
+/* ==========================
+   募集職種・募集カード
+========================== */
+
+.job-list {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+    margin-top: 30px;
+}
+
+.job-card {
+    background-color: var(--beige-light);
+    border: 1px solid var(--beige);
+    border-radius: 12px;
+    padding: 24px;
+}
+
+.job-card h3 {
+    color: var(--brown);
+    text-align: center;
+    background-color: var(--beige);
+    padding: 12px;
+    border-radius: 8px;
+}
+
+
+/* ==========================
+   募集要項
+========================== */
+
+.job-card dt {
+    color: var(--brown-dark);
+    font-weight: bold;
+    border-bottom: 1px solid var(--beige);
+    margin-top: 18px;
+}
+
+.job-card dd {
+    margin: 8px 0 0;
+}
+
+
+/* ==========================
+   応募案内
+========================== */
+
+#entry p {
+    font-size: 20px;
+    line-height: 2;
+    border-radius: 18px;
+    padding: 30px;
+    text-align: center;
+}
+
+
+/* ==========================
+   フッター
+========================== */
+
+footer {
+    background-color: var(--brown-dark);
+    color: var(--white);
+    text-align: center;
+    padding: 16px 24px;
+    margin-top: auto;
+}
+
