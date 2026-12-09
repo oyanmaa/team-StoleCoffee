@@ -23,13 +23,6 @@
     font-family: "Noto Serif JP", serif;
 }
 
-header {
-    font-family: "Noto Serif JP", serif;
-}
-
-.header-logo {
-    font-weight: 500;
-}
 
 body {
     margin: 0;
@@ -186,18 +179,5 @@ main section {
     border-radius: 18px;
     padding: 30px;
     text-align: center;
-}
-
-
-/* ==========================
-   フッター
-========================== */
-
-footer {
-    background-color: var(--brown-dark);
-    color: var(--white);
-    text-align: center;
-    padding: 16px 24px;
-    margin-top: auto;
 }
 
