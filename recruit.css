@@ -20,7 +20,7 @@
 
 * {
     box-sizing: border-box;
-    font-family: "Noto Serif JP", serif;
+    /* font-family: "Noto Serif JP", serif; */
 }
 
 
@@ -28,8 +28,8 @@ body {
     margin: 0;
     background-color: var(--white);
     color: var(--text);
-    font-family: "Noto Sans JP", sans-serif;
-    line-height: 1.8;
+    /* font-family: "Noto Sans JP", sans-serif;
+    line-height: 1.8; */
 }
 
 h1, h2, h3 {
